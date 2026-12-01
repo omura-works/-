@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>物理基礎 2学期末考査 解き直しレポート</title>
+<style>
+@page { size: A4 portrait; margin: 14mm 14mm 14mm 16mm; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #fff; color: #111; }
+body { font-family: "IPAGothic", "IPAPGothic", sans-serif; font-size: 10.5pt; line-height: 1.6; }
+.page { break-after: page; }
+.page:last-child { break-after: auto; }
+h1 { font-size: 17pt; margin: 0 0 1mm; border-bottom: 2px solid #111; padding-bottom: 1.5mm; }
+.sub { font-size: 9.5pt; color: #444; margin-bottom: 4mm; }
+h2 { font-size: 12.5pt; margin: 5mm 0 2mm; padding: 1mm 2.5mm; background: #e9e9e9; border-left: 4px solid #111; }
+h2:first-of-type { margin-top: 2mm; }
+.qtext { margin: 0 0 2mm; font-size: 10pt; }
+table.s { width: 100%; border-collapse: collapse; table-layout: fixed; margin-bottom: 2mm; }
+table.s th, table.s td { border: 1px solid #555; padding: 1.2mm 2mm; vertical-align: middle; }
+table.s th { background: #f3f3f3; font-weight: bold; font-size: 9pt; }
+table.s td.no { width: 13mm; text-align: center; font-weight: bold; }
+table.s th:first-child { width: 15mm; } table.s th:last-child { width: 50mm; } table.s.q7 th:first-child { width: auto; }
+table.s td.ans { width: 46mm; font-weight: bold; background: #fff8d6; }
+.legend { font-size: 8.5pt; color: #444; margin: 0 0 2mm; }
+.fig { margin: 1mm auto 2mm; display: flex; justify-content: center; }
+.note { font-size: 9pt; color: #333; margin: 1mm 0 2mm; }
+.vec { position: relative; display: inline-block; font-style: italic; }
+.vec::before { content: "→"; position: absolute; top: -0.85em; left: 0; right: 0; text-align: center; font-size: .7em; font-style: normal; }
+sub { font-size: .7em; vertical-align: -0.25em; line-height: 0; }
+.frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; line-height: 1.15; margin: 0 1px; }
+.frac > span:first-child { border-bottom: 1px solid currentColor; padding: 0 2px; }
+.box { border: 1.5px solid #111; padding: 3mm 4mm; margin-top: 3mm; }
+.box p { margin: 0 0 2mm; }
+.box ul { margin: 0 0 2mm; padding-left: 5mm; }
+.write { border-bottom: 1px dotted #888; height: 8mm; }
+svg text { font-family: "IPAGothic", sans-serif; }
+</style>
+</head>
+<body>
+
+<!-- ============ 1枚目 ============ -->
+<div class="page">
+<h1>物理基礎　2学期末考査　解き直しレポート</h1>
+<div class="sub">各問題の「考え方（式）」と「答え」をまとめ、最後に反省を書く。重力加速度は大問4では g、大問5・6では 9.8 m/s² とする。</div>
+
+<h2>大問1　以下に答えよ。</h2>
+<table class="s">
+<tr><th>問</th><th>問題（要約）</th><th>答え</th></tr>
+<tr><td class="no">(1)</td><td>大きさと向きを持つ物理量</td><td class="ans">ベクトル</td></tr>
+<tr><td class="no">(2)</td><td>ピンと張った糸や紐が物体を引く力</td><td class="ans">張力</td></tr>
+<tr><td class="no">(3)</td><td>液体中の物体にはたらく上向きの力</td><td class="ans">浮力</td></tr>
+<tr><td class="no">(4)</td><td>静止した物体が床から受ける摩擦力</td><td class="ans">静止摩擦力</td></tr>
+<tr><td class="no">(5)</td><td>動き出す瞬間に床から受けていた摩擦力</td><td class="ans">最大静止摩擦力（最大摩擦力）</td></tr>
+</table>
+
+<h2>大問2　空欄を埋めよ。</h2>
+<p class="qtext"><span class="vec">A</span>＋<span class="vec">B</span>は、<span class="vec">A</span>の（1）に<span class="vec">B</span>の（2）を重ね、<span class="vec">A</span>の（3）から<span class="vec">B</span>の（4）に引いた矢印。<span class="vec">A</span>－<span class="vec">B</span>＝<span class="vec">A</span>＋（5）。簡便法は<span class="vec">A</span>と<span class="vec">B</span>を（6）とする（7）形の（8）。（9）移動しても大きさと向きは（10）ない。</p>
+<div class="fig">
+<svg width="150mm" height="34mm" viewBox="0 0 1500 340" fill="none" stroke="#111" stroke-width="4">
+  <defs><marker id="m2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111" stroke="none"/></marker></defs>
+  <g font-size="34" fill="#111" stroke="none"><text x="20" y="40">つなぐ方法（始点→終点）</text><text x="560" y="40">平行四辺形の方法</text><text x="1060" y="40">引き算 A−B＝A＋(−B)</text></g>
+  <!-- tip to tail -->
+  <line x1="40" y1="290" x2="260" y2="170" marker-end="url(#m2)"/>
+  <line x1="260" y1="170" x2="460" y2="230" marker-end="url(#m2)"/>
+  <line x1="40" y1="290" x2="460" y2="230" stroke-dasharray="14 8" marker-end="url(#m2)"/>
+  <g font-size="30" fill="#111" stroke="none"><text x="120" y="210">A</text><text x="360" y="180">B</text><text x="210" y="320">A＋B</text></g>
+  <!-- parallelogram -->
+  <line x1="580" y1="290" x2="780" y2="150" marker-end="url(#m2)"/>
+  <line x1="580" y1="290" x2="880" y2="290" marker-end="url(#m2)"/>
+  <line x1="780" y1="150" x2="1080" y2="150" stroke-width="2" stroke-dasharray="8 8"/>
+  <line x1="880" y1="290" x2="1080" y2="150" stroke-width="2" stroke-dasharray="8 8"/>
+  <line x1="580" y1="290" x2="1075" y2="153" stroke-width="4" marker-end="url(#m2)"/>
+  <g font-size="30" fill="#111" stroke="none"><text x="640" y="200">A</text><text x="730" y="325">B</text><text x="900" y="200">対角線＝A＋B</text></g>
+  <!-- minus -->
+  <line x1="1140" y1="290" x2="1300" y2="170" marker-end="url(#m2)"/>
+  <line x1="1300" y1="170" x2="1300" y2="290" marker-end="url(#m2)"/>
+  <line x1="1140" y1="290" x2="1296" y2="290" stroke-dasharray="14 8" marker-end="url(#m2)"/>
+  <g font-size="30" fill="#111" stroke="none"><text x="1180" y="210">A</text><text x="1315" y="240">−B</text><text x="1160" y="325">A−B</text></g>
+</svg>
+</div>
+<table class="s">
+<tr><th>空欄</th><th>考え方</th><th>答え</th></tr>
+<tr><td class="no">(1)(2)</td><td>Aの先端にBの根元をつなぐ</td><td class="ans">(1) 終点　(2) 始点</td></tr>
+<tr><td class="no">(3)(4)</td><td>Aの根元からBの先端へ引く</td><td class="ans">(3) 始点　(4) 終点</td></tr>
+<tr><td class="no">(5)</td><td>引き算は「逆向きのベクトルを足す」</td><td class="ans">－<span class="vec">B</span></td></tr>
+<tr><td class="no">(6)〜(8)</td><td>2つのベクトルを2辺とした平行四辺形の対角線</td><td class="ans">(6) 2辺（隣り合う2辺）<br>(7) 平行四辺　(8) 対角線</td></tr>
+<tr><td class="no">(9)(10)</td><td>ベクトルは平行移動しても同じもの</td><td class="ans">(9) 平行　(10) 変わら</td></tr>
+</table>
+</div>
+
+<!-- ============ 2枚目 ============ -->
+<div class="page">
+<h2>大問3　図を参考に、2本の糸でつるした物体のつり合いを考える。</h2>
+<div class="fig">
+<svg width="95mm" height="50mm" viewBox="0 0 950 500" fill="none" stroke="#111" stroke-width="4">
+  <defs><marker id="m3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111" stroke="none"/></marker></defs>
+  <line x1="60" y1="50" x2="890" y2="50"/>
+  <g stroke-width="2"><path d="M80,50 l18,-22 M130,50 l18,-22 M180,50 l18,-22 M230,50 l18,-22 M280,50 l18,-22 M330,50 l18,-22 M380,50 l18,-22 M430,50 l18,-22 M480,50 l18,-22 M530,50 l18,-22 M580,50 l18,-22 M630,50 l18,-22 M680,50 l18,-22 M730,50 l18,-22 M780,50 l18,-22 M830,50 l18,-22"/></g>
+  <line x1="200" y1="50" x2="400" y2="330"/>
+  <line x1="820" y1="50" x2="420" y2="330"/>
+  <circle cx="410" cy="350" r="28"/>
+  <line x1="300" y1="190" x2="270" y2="148" marker-end="url(#m3)"/>
+  <line x1="620" y1="190" x2="680" y2="148" marker-end="url(#m3)"/>
+  <line x1="410" y1="380" x2="410" y2="470" marker-end="url(#m3)"/>
+  <path d="M260,50 A60,60 0 0 1 235,98" stroke-width="2.5"/>
+  <path d="M740,50 A80,80 0 0 0 755,96" stroke-width="2.5"/>
+  <!-- components of T1 -->
+  <line x1="300" y1="190" x2="200" y2="190" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#m3)"/>
+  <line x1="300" y1="190" x2="300" y2="90" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#m3)"/>
+  <g font-size="32" fill="#111" stroke="none">
+    <text x="245" y="92">θ₁</text><text x="700" y="92">θ₂</text>
+    <text x="220" y="260">T₁</text><text x="660" y="250">T₂</text><text x="430" y="460">mg</text>
+    <text x="90" y="215" font-size="26">T₁cosθ₁</text><text x="310" y="125" font-size="26">T₁sinθ₁</text>
+  </g>
+</svg>
+</div>
+<p class="note">θ₁・θ₂ は天井（水平）と糸のなす角。斜めの力は「水平成分＝T cosθ」「垂直成分＝T sinθ」に分ける（点線は T₁ の分け方の例）。</p>
+<table class="s">
+<tr><th>問</th><th>考え方（式）</th><th>答え</th></tr>
+<tr><td class="no">(1)</td><td>水平方向は角θ₁の隣の辺 → cos</td><td class="ans">T₁cosθ₁</td></tr>
+<tr><td class="no">(2)</td><td>垂直方向は角θ₁の向かいの辺 → sin</td><td class="ans">T₁sinθ₁</td></tr>
+<tr><td class="no">(3)</td><td>(1)と同じ</td><td class="ans">T₂cosθ₂</td></tr>
+<tr><td class="no">(4)</td><td>(2)と同じ</td><td class="ans">T₂sinθ₂</td></tr>
+<tr><td class="no">(5)</td><td>左向きの力＝右向きの力</td><td class="ans">T₁cosθ₁＝T₂cosθ₂</td></tr>
+<tr><td class="no">(6)</td><td>上向きの力＝下向きの力（重力 mg）</td><td class="ans">T₁sinθ₁＋T₂sinθ₂＝mg</td></tr>
+<tr><td class="no">(7)</td><td>(5)の両辺を cosθ₁ で割る</td><td class="ans">T₁＝<span class="frac"><span>T₂cosθ₂</span><span>cosθ₁</span></span></td></tr>
+<tr><td class="no">(8)</td><td>(7)を(6)に代入：<span class="frac"><span>T₂cosθ₂</span><span>cosθ₁</span></span>sinθ₁＋T₂sinθ₂＝mg　→ cosθ₁ で通分</td><td class="ans">mg＝<span class="frac"><span>T₂(sinθ₁cosθ₂＋cosθ₁sinθ₂)</span><span>cosθ₁</span></span></td></tr>
+<tr><td class="no">(9)</td><td>(8)の分子＝sin(θ₁＋θ₂) より T₂＝<span class="frac"><span>mg cosθ₁</span><span>sin(θ₁＋θ₂)</span></span>。これを(7)に代入</td><td class="ans">T₁＝<span class="frac"><span>mg cosθ₂</span><span>sin(θ₁＋θ₂)</span></span></td></tr>
+<tr><td class="no">(10)</td><td>(8)を T₂ について解く</td><td class="ans">T₂＝<span class="frac"><span>mg cosθ₁</span><span>sin(θ₁＋θ₂)</span></span></td></tr>
+</table>
+<p class="note">★ この (9)(10) の公式は大問4(3)(4)でそのまま使える。</p>
+</div>
+
+<!-- ============ 3枚目 ============ -->
+<div class="page">
+<h2>大問4　それぞれについて未知数を求めよ。（重力加速度は g）</h2>
+<div class="fig"><svg width="110mm" height="78.9mm" viewBox="0 0 920 660" stroke="#000" fill="none" stroke-width="3">
+    <defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#000" stroke="none"/></marker></defs>
+    <g font-size="34" fill="#000" stroke="none">
+      <text x="0" y="40">(1)</text><text x="470" y="40">(2)</text>
+      <text x="0" y="370">(3)</text><text x="460" y="330">(4)</text>
+    </g>
+    <!-- (1) -->
+    <line x1="110" y1="30" x2="400" y2="30"/><line x1="400" y1="30" x2="400" y2="270"/>
+    <line x1="140" y1="30" x2="170" y2="235"/>
+    <circle cx="175" cy="255" r="20"/>
+    <line x1="195" y1="255" x2="400" y2="255"/>
+    <line x1="158" y1="150" x2="152" y2="110" marker-end="url(#ar)"/>
+    <line x1="290" y1="255" x2="330" y2="255" marker-end="url(#ar)"/>
+    <path d="M150,30 A20,20 0 0 1 145,55" stroke-width="2"/>
+    <path d="M60,270 Q120,250 155,258" stroke-width="2"/>
+    <g font-size="30" fill="#000" stroke="none"><text x="160" y="62">30°</text><text x="105" y="150">T<tspan font-size="20" dy="6">1</tspan></text><text x="330" y="235">T<tspan font-size="20" dy="6">2</tspan></text><text x="0" y="285">20kg</text></g>
+    <!-- (2) -->
+    <line x1="540" y1="30" x2="880" y2="30"/><line x1="540" y1="30" x2="540" y2="290"/>
+    <line x1="860" y1="30" x2="745" y2="232"/>
+    <circle cx="735" cy="250" r="20"/>
+    <line x1="715" y1="250" x2="540" y2="250"/>
+    <line x1="590" y1="250" x2="560" y2="250" marker-end="url(#ar)"/>
+    <line x1="800" y1="134" x2="820" y2="99" marker-end="url(#ar)"/>
+    <path d="M820,30 A40,40 0 0 0 840,65" stroke-width="2"/>
+    <path d="M748,268 Q770,300 810,290" stroke-width="2"/>
+    <g font-size="30" fill="#000" stroke="none"><text x="785" y="68">θ</text><text x="845" y="140">T<tspan font-size="20" dy="6">2</tspan></text><text x="570" y="215">T<tspan font-size="20" dy="6">1</tspan></text><text x="815" y="300">10kg</text></g>
+    <!-- (3) -->
+    <line x1="90" y1="360" x2="450" y2="360"/>
+    <line x1="120" y1="360" x2="185" y2="582"/>
+    <line x1="430" y1="360" x2="210" y2="585"/>
+    <circle cx="195" cy="600" r="22"/>
+    <line x1="155" y1="480" x2="145" y2="446" marker-end="url(#ar)"/>
+    <line x1="320" y1="473" x2="345" y2="447" marker-end="url(#ar)"/>
+    <path d="M135,360 A18,18 0 0 0 130,392" stroke-width="2"/>
+    <path d="M395,360 A35,35 0 0 0 400,390" stroke-width="2"/><path d="M403,360 A28,28 0 0 0 407,384" stroke-width="2"/>
+    <path d="M80,595 Q140,585 172,598" stroke-width="2"/>
+    <g font-size="30" fill="#000" stroke="none"><text x="145" y="395">60°</text><text x="340" y="395">30°</text><text x="95" y="485">T<tspan font-size="20" dy="6">1</tspan></text><text x="330" y="515">T<tspan font-size="20" dy="6">2</tspan></text><text x="0" y="610">100kg</text></g>
+    <!-- (4) -->
+    <line x1="500" y1="360" x2="910" y2="360"/>
+    <line x1="525" y1="360" x2="655" y2="560"/>
+    <line x1="880" y1="360" x2="680" y2="565"/>
+    <circle cx="665" cy="578" r="22"/>
+    <line x1="590" y1="460" x2="565" y2="421" marker-end="url(#ar)"/>
+    <line x1="790" y1="452" x2="815" y2="427" marker-end="url(#ar)"/>
+    <path d="M545,360 A22,22 0 0 1 537,380" stroke-width="2"/>
+    <path d="M845,360 A35,35 0 0 0 852,390" stroke-width="2"/><path d="M853,360 A28,28 0 0 0 858,384" stroke-width="2"/>
+    <path d="M680,598 Q700,625 740,622" stroke-width="2"/>
+    <g font-size="30" fill="#000" stroke="none"><text x="550" y="395">45°</text><text x="780" y="395">30°</text><text x="510" y="470">T<tspan font-size="20" dy="6">2</tspan></text><text x="820" y="470">T<tspan font-size="20" dy="6">1</tspan></text><text x="745" y="635">20kg</text></g>
+  </svg></div>
+<p class="note">角度は天井（水平）と糸のなす角。力の単位は N（答えは g を含む式）。</p>
+<table class="s">
+<tr><th>問</th><th>考え方（式）</th><th>答え</th></tr>
+<tr><td class="no">(1)</td><td>垂直：T₁sin30°＝20g<br>水平：T₂＝T₁cos30°</td><td class="ans">T₁＝40g [N]<br>T₂＝20√3 g [N]</td></tr>
+<tr><td class="no">(2)</td><td>垂直：T₂sinθ＝10g<br>水平：T₁＝T₂cosθ</td><td class="ans">T₁＝<span class="frac"><span>10g cosθ</span><span>sinθ</span></span> [N]<br>T₂＝<span class="frac"><span>10g</span><span>sinθ</span></span> [N]</td></tr>
+<tr><td class="no">(3)</td><td>大問3の公式で θ₁＝60°, θ₂＝30°, sin90°＝1<br>T₁＝100g·cos30°，T₂＝100g·cos60°</td><td class="ans">T₁＝50√3 g [N]<br>T₂＝50g [N]</td></tr>
+<tr><td class="no">(4)</td><td>左の糸(T₂)45°，右の糸(T₁)30°，sin75°＝<span class="frac"><span>√6＋√2</span><span>4</span></span><br>T₁＝<span class="frac"><span>20g·cos45°</span><span>sin75°</span></span>，T₂＝<span class="frac"><span>20g·cos30°</span><span>sin75°</span></span>　→ 有理化</td><td class="ans">T₁＝20(√3−1)g [N]<br>T₂＝10(3√2−√6)g [N]</td></tr>
+</table>
+<p class="note">(4)は <span class="frac"><span>40g</span><span>1＋√3</span></span>、<span class="frac"><span>20√6 g</span><span>1＋√3</span></span> と書いても同じ値（有理化すると上の答え）。</p>
+</div>
+
+<!-- ============ 4枚目 ============ -->
+<div class="page">
+<h2>大問5　それぞれについて未知数を求めよ。（重力加速度は 9.8）</h2>
+<div class="fig"><svg width="100mm" height="79.3mm" viewBox="0 0 920 730" stroke="#000" fill="none" stroke-width="3">
+    <g font-size="34" fill="#000" stroke="none"><text x="0" y="35">(1)</text><text x="470" y="35">(2)</text><text x="0" y="410">(3)</text><text x="470" y="390">(4)</text></g>
+    <!-- (1) -->
+    <polyline points="80,30 80,250 360,250 360,30"/>
+    <line x1="80" y1="70" x2="360" y2="70"/>
+    <rect x="135" y="50" width="185" height="180"/>
+    <path d="M126,52 Q116,60 126,68 M126,74 Q112,150 126,226" stroke-width="2"/>
+    <g font-size="30" fill="#000" stroke="none"><text x="92" y="68" font-size="24">1</text><text x="92" y="160">5</text><text x="270" y="215">ρ'</text><text x="325" y="242">ρ</text>
+      <text x="80" y="295">ρ＝1200kg/m³</text><text x="80" y="335">V＝10 m³</text></g>
+    <line x1="400" y1="130" x2="520" y2="130" stroke-width="2"/><path d="M505,122 L522,130 L505,138" stroke-width="2"/>
+    <!-- (2) -->
+    <polyline points="560,30 560,290 860,290 860,30"/>
+    <line x1="560" y1="65" x2="860" y2="65"/>
+    <rect x="625" y="65" width="170" height="195"/>
+    <rect x="680" y="30" width="60" height="35"/><rect x="698" y="12" width="24" height="18"/>
+    <g font-size="30" fill="#000" stroke="none"><text x="830" y="35">m kg</text></g>
+    <!-- (3) -->
+    <line x1="210" y1="390" x2="300" y2="390"/>
+    <g stroke-width="2"><line x1="215" y1="388" x2="228" y2="375"/><line x1="235" y1="388" x2="248" y2="375"/><line x1="255" y1="388" x2="268" y2="375"/><line x1="275" y1="388" x2="288" y2="375"/></g>
+    <polyline points="80,420 80,600 360,600 360,420"/>
+    <line x1="80" y1="450" x2="360" y2="450"/>
+    <line x1="255" y1="390" x2="255" y2="505"/>
+    <circle cx="255" cy="535" r="30"/>
+    <g font-size="30" fill="#000" stroke="none"><text x="240" y="545" font-size="26">ρ′</text><text x="325" y="590">ρ</text>
+      <text x="40" y="640">ρ＝1000kg/m³</text><text x="40" y="680">V＝1 m³</text><text x="210" y="680">ρ'＝1200kg/m³</text></g>
+    <!-- (4) -->
+    <polyline points="560,380 560,580 860,580 860,380"/>
+    <line x1="560" y1="410" x2="860" y2="410"/>
+    <circle cx="705" cy="460" r="30"/>
+    <line x1="705" y1="490" x2="705" y2="580"/>
+    <g font-size="30" fill="#000" stroke="none"><text x="690" y="470" font-size="26">ρ′</text><text x="825" y="570">ρ</text>
+      <text x="560" y="620">ρ＝1000kg/m³</text><text x="560" y="660">V＝2 m³</text><text x="720" y="660">ρ'＝800kg/m³</text></g>
+  </svg></div>
+<p class="note">基本の式：浮力＝ρ<sub>液体</sub>×V<sub>沈んだ部分</sub>×g，重さ＝ρ<sub>物体</sub>×V×g</p>
+<table class="s">
+<tr><th>問</th><th>考え方（式）</th><th>答え</th></tr>
+<tr><td class="no">(1)</td><td>高さ 1＋5＝6 のうち 5 が沈む → V<sub>沈</sub>＝10×<span class="frac"><span>5</span><span>6</span></span><br>浮いて静止：ρ'×10×g＝1200×10×<span class="frac"><span>5</span><span>6</span></span>×g</td><td class="ans">ρ'＝1000 kg/m³</td></tr>
+<tr><td class="no">(1)</td><td>浮力＝重さ＝1000×10×9.8</td><td class="ans">物体の浮力＝98000 N<br>（9.8×10⁴ N）</td></tr>
+<tr><td class="no">(2)</td><td>全部沈む：浮力＝1200×10×9.8</td><td class="ans">物体の浮力＝117600 N<br>（1.176×10⁵ N）</td></tr>
+<tr><td class="no">(2)</td><td>浮力＝物体の重さ＋おもりの重さ<br>1200×10×g＝1000×10×g＋m×g</td><td class="ans">おもりの質量 m＝2000 kg</td></tr>
+<tr><td class="no">(3)</td><td>重さ＝1200×1×9.8</td><td class="ans">小球の重さ＝11760 N</td></tr>
+<tr><td class="no">(3)</td><td>張力＋浮力＝重さ　浮力＝1000×1×9.8＝9800<br>T＝11760−9800</td><td class="ans">小球の張力＝1960 N</td></tr>
+<tr><td class="no">(4)</td><td>浮力＝1000×2×9.8</td><td class="ans">小球の浮力＝19600 N</td></tr>
+<tr><td class="no">(4)</td><td>浮力＝重さ＋張力（糸は下向きに引く）<br>重さ＝800×2×9.8＝15680　T＝19600−15680</td><td class="ans">小球の張力＝3920 N</td></tr>
+</table>
+</div>
+
+<!-- ============ 5枚目 ============ -->
+<div class="page">
+<h2>大問6　それぞれについて未知数を求めよ。（重力加速度は 9.8）</h2>
+<div class="fig"><svg width="84mm" height="56.6mm" viewBox="0 0 920 620" stroke="#000" fill="none" stroke-width="3">
+    <defs><marker id="ar2" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#000" stroke="none"/></marker></defs>
+    <g font-size="34" fill="#000" stroke="none"><text x="0" y="35">(1)</text><text x="400" y="35">(2)</text><text x="0" y="300">(3)</text><text x="460" y="300">(4)</text></g>
+    <!-- (1) -->
+    <line x1="60" y1="170" x2="370" y2="170"/>
+    <g stroke-width="2"><path d="M70,185 l12,-13 M95,185 l12,-13 M120,185 l12,-13 M145,185 l12,-13 M170,185 l12,-13 M195,185 l12,-13 M220,185 l12,-13 M245,185 l12,-13 M270,185 l12,-13 M295,185 l12,-13 M320,185 l12,-13 M345,185 l12,-13"/></g>
+    <rect x="150" y="70" width="140" height="100"/>
+    <line x1="290" y1="120" x2="350" y2="120" marker-end="url(#ar2)"/><circle cx="270" cy="120" r="3" fill="#000"/>
+    <line x1="210" y1="160" x2="110" y2="160" marker-end="url(#ar2)"/>
+    <path d="M270,70 L300,45" stroke-width="2"/>
+    <g font-size="30" fill="#000" stroke="none"><text x="165" y="58">静止</text><text x="305" y="45">5kg</text><text x="355" y="130">10N</text><text x="100" y="145">f</text></g>
+    <!-- (2) -->
+    <line x1="460" y1="170" x2="880" y2="170"/>
+    <g stroke-width="2"><path d="M470,185 l12,-13 M495,185 l12,-13 M520,185 l12,-13 M545,185 l12,-13 M570,185 l12,-13 M595,185 l12,-13 M620,185 l12,-13 M645,185 l12,-13 M670,185 l12,-13 M695,185 l12,-13 M720,185 l12,-13 M745,185 l12,-13 M770,185 l12,-13 M795,185 l12,-13 M820,185 l12,-13 M845,185 l12,-13"/></g>
+    <rect x="590" y="80" width="160" height="90"/>
+    <line x1="750" y1="125" x2="820" y2="125" marker-end="url(#ar2)"/><circle cx="730" cy="125" r="3" fill="#000"/>
+    <line x1="650" y1="160" x2="560" y2="160" marker-end="url(#ar2)"/>
+    <path d="M548,68 Q578,70 592,88" stroke-width="2"/>
+    <g font-size="30" fill="#000" stroke="none"><text x="490" y="60">10kg</text><text x="600" y="65">滑りだした瞬間</text><text x="825" y="135">50N</text><text x="490" y="150">f<tspan font-size="20" dy="6">MAX</tspan></text></g>
+    <!-- (3) -->
+    <line x1="130" y1="560" x2="410" y2="400"/>
+    <line x1="130" y1="560" x2="410" y2="560"/>
+    <g stroke-width="2"><path d="M155,546 l-8,-14 M330,446 l-8,-14 M360,429 l-8,-14 M390,412 l-8,-14 M180,532 l-8,-14"/></g>
+    <polygon points="230,503 310,457 280,405 200,451"/>
+    <path d="M175,560 A45,45 0 0 0 170,537" stroke-width="2"/>
+    <path d="M90,345 Q160,350 214,474" stroke-width="2"/>
+    <g font-size="30" fill="#000" stroke="none"><text x="105" y="330">滑りだした瞬間</text><text x="40" y="360">1kg</text><text x="180" y="555">θ</text><text x="140" y="600">θ＝30°</text></g>
+    <!-- (4) -->
+    <line x1="540" y1="580" x2="860" y2="340"/>
+    <line x1="540" y1="580" x2="860" y2="580"/>
+    <line x1="860" y1="340" x2="860" y2="580"/>
+    <polyline points="840,580 840,560 860,560" stroke-width="2"/>
+    <g stroke-width="2"><path d="M580,550 l9,12 M640,505 l9,12 M700,460 l9,12 M760,415 l9,12 M820,370 l9,12"/></g>
+    <polygon points="620,520 700,460 658,404 578,464"/>
+    <path d="M590,580 A50,50 0 0 0 580,550" stroke-width="2"/>
+    <path d="M540,380 Q580,380 605,450" stroke-width="2"/>
+    <g font-size="30" fill="#000" stroke="none"><text x="590" y="330">滑りだした瞬間</text><text x="470" y="385">10kg</text><text x="700" y="420">5</text><text x="875" y="470">3</text><text x="700" y="615">4</text></g>
+  </svg></div>
+<p class="note">基本の式：垂直抗力 N＝(面に垂直な重力の成分)，最大摩擦力 f<sub>max</sub>＝μN　→　μ＝<span class="frac"><span>f<sub>max</sub></span><span>N</span></span>。斜面で滑りだす瞬間は f<sub>max</sub>＝mg sinθ，N＝mg cosθ，μ＝tanθ。</p>
+<table class="s">
+<tr><th>問</th><th>考え方（式）</th><th>答え</th></tr>
+<tr><td class="no">(1)</td><td>N＝5×9.8<br>静止しているので f＝引く力</td><td class="ans">垂直抗力 N＝49 N<br>f＝10 N</td></tr>
+<tr><td class="no">(2)</td><td>滑りだす瞬間なので f<sub>max</sub>＝引く力<br>μ＝<span class="frac"><span>50</span><span>10×9.8</span></span></td><td class="ans">f<sub>max</sub>＝50 N<br>μ＝<span class="frac"><span>25</span><span>49</span></span>≒0.51</td></tr>
+<tr><td class="no">(3)</td><td>f<sub>max</sub>＝1×9.8×sin30°<br>μ＝tan30°</td><td class="ans">f<sub>max</sub>＝4.9 N<br>μ＝<span class="frac"><span>1</span><span>√3</span></span>（＝<span class="frac"><span>√3</span><span>3</span></span>≒0.58）</td></tr>
+<tr><td class="no">(4)</td><td>辺が 3:4:5 → sinθ＝<span class="frac"><span>3</span><span>5</span></span>，cosθ＝<span class="frac"><span>4</span><span>5</span></span>，tanθ＝<span class="frac"><span>3</span><span>4</span></span><br>N＝10×9.8×<span class="frac"><span>4</span><span>5</span></span></td><td class="ans">垂直抗力 N＝78.4 N<br>μ＝<span class="frac"><span>3</span><span>4</span></span>＝0.75</td></tr>
+</table>
+
+<h2 style="font-size:11pt">大問7　液体 1200 kg/m³ に固体 900 kg/m³ を浮かべた。液面より上の体積が 1000 m³ のとき、固体の全体積は？</h2>
+<table class="s q7">
+<tr><th>考え方（式）</th><th>答え</th></tr>
+<tr><td>全体積を V とすると、沈んでいる体積は V−1000<br>重さ＝浮力：900×V×g＝1200×(V−1000)×g　→　300V＝1200000</td><td class="ans" style="width:46mm">V＝4000 m³</td></tr>
+</table>
+
+<div class="box">
+<p><b>反省</b></p>
+<p>用語を答える大問1は全問正解できた。一方、得点は知識・理解14点、思考・判断・表現8点（各50点満点）と低かった。大問2の始点・終点や大問4(3)(4)、大問5(3)(4)のように、値は合っているのに×になった問題があるので、字の読みやすさや単位（N, kg など）の書き忘れが原因ではないか先生に確認したい。また大問3では sin と cos を取り違え、大問6では斜面で重力を分ける考え方があいまいだった。次のテストでは、①字をていねいに書き単位を必ず付ける、②角度の隣の辺は cos・向かいの辺は sin と図に書き込んでから式を立てる、③浮力と摩擦の基本式を覚え直す、の3点を意識して取り組みたい。</p>
+</div>
+</div>
+
+</body>
+</html>
