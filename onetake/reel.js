@@ -219,7 +219,7 @@ function buildLetters(mat) {
     ['a', xa, [arc(0, m, UR, 0, 360, 56), line(UR, m + UR, UR, RHO)], 1],
     ['u', xu, [[...line(-UR, m + UR, -UR, m, 10), ...arc(0, m, UR, 180, 360, 40).slice(1), ...line(UR, m, UR, m + UR, 10).slice(1)]], 0],
     ['d', xd, [arc(0, m, UR, 0, 360, 56), line(UR, asc, UR, RHO)], 1],
-    ['e', xe, [[...line(-UR, m, UR, m, 14), ...arc(0, m, UR, 0, 318, 56).slice(1)]], 2],
+    ['e', xe, [arc(0, m, UR, 0, 318, 56), line(-UR, m, UR, m)], 2],
   ];
   const cap = new THREE.SphereGeometry(RHO, 28, 18);
   for (const [, x, strokes, order] of defs) {
@@ -409,7 +409,7 @@ function drawSample(b, i, n) {
   const now = C[WIPES[w][1]], prev = w ? C[WIPES[w - 1][1]] : now, u = w ? prog(b, WIPES[w][0], WIPES[w][0] + WIPES[w][2]) : 1;
   bgMat.uniforms.a.value.copy(prev); bgMat.uniforms.c.value.copy(now);
   const s = h.p.clone().project(camera); bgMat.uniforms.o.value.set(w === 1 || w === 4 ? 0 : s.x * 16 / 9, w === 1 || w === 4 ? 0 : s.y);
-  bgMat.uniforms.r.value = (w === 4 ? u ** 2.6 : w === 1 ? 1 : outExpo(u)) * 4.4;
+  bgMat.uniforms.r.value = (w === 4 ? u ** 2.6 : w === 1 ? 1 : u ** 1.35) * 4.4;
   const mix = prev.clone().lerp(now, u);
   hemi.color.copy(mix).lerp(C.cream, 0.5); hemi.groundColor.copy(mix);
   hemi.intensity = 0.7;
